@@ -1,0 +1,1 @@
+print("Setup complete — ready for Day 2!")
